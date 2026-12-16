@@ -1,38 +1,70 @@
-<h1 align="center">Hi 👋, I'm Ana! for internet folks anamumaq</h1>
-<h3 align="center">Data Analyst with a business background and self-taught learner</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=anamumaq&label=Profile%20views&color=0e75b6&style=flat" alt="anamumaq" /> </p>
-
-- 🔭 I’m currently working on **social projects with data**
-
-- 🌱 I’m currently learning **Data Scientist and cloud**
-
-- 👨‍💻 All of my projects are available at [https://www.anamumaq.com](https://www.anamumaq.com)
-
-- 📝 I regularly write articles on [https://medium.com/@anamumaq](https://medium.com/@anamumaq)
-
-- 📫 How to reach me **ana.munozmaquera@gmail.com**
-
-- 📄 Know about my experiences [https://www.anamumaq.com/resume](https://www.anamumaq.com/resume)
-
-- ⚡ Fun fact **I live in the Highlands, and I love it**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/camotefritoo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="camotefritoo" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/anamunozmaquera" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="anamunozmaquera" height="30" width="40" /></a>
-<a href="https://kaggle.com/anamumaq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="anamumaq" height="30" width="40" /></a>
-<a href="https://instagram.com/anamumaq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="anamumaq" height="30" width="40" /></a>
-<a href="https://medium.com/@anamumaq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@anamumaq" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/anamumaq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="anamumaq" height="30" width="40" /></a>
+<h1 align="center">Ana Muñoz Maquera</h1>
+<p align="center">
+  <strong>Quantitative Data Scientist &amp; MSc Student in Economics, Finance &amp; Computing</strong><br>
+  <em>Econometrics · Applied Machine Learning · People &amp; Business Analytics</em>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/anamunozmaquera" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://medium.com/@anamumaq" target="_blank">
+    <img src="https://img.shields.io/badge/Medium-0f172a?style=flat-square&logo=medium&logoColor=white" alt="Medium" />
+  </a>
+  <a href="https://kaggle.com/anamumaq" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-0f172a?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" />
+  </a>
+  <a href="https://www.tiktok.com/@anamumaq" target="_blank">
+    <img src="https://img.shields.io/badge/TikTok-0f172a?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://sites.google.com/view/anamumaq" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-1e3a5f?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:ana.munozmaquera@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1e3a5f?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=anamumaq&show_icons=true&locale=en&layout=compact" alt="anamumaq" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anamumaq&show_icons=true&locale=en" alt="anamumaq" /></p>
+### About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anamumaq&" alt="anamumaq" /></p>
+I am a quantitative analyst with a background in business engineering and econometrics, currently pursuing an **MSc in Economics, Finance & Computing (MECOFIN)** at Universidad de Huelva. My work bridges statistical modeling, machine learning, and decision-oriented analytics.
+
+- **Currently working on:** Cross-country machine learning research on **financial inclusion**, evaluating model transferability and demographic fairness across gender and age (using World Bank data).
+- **Research & Analytics:** eSports economics (panel data analysis of global player earnings), HR analytics (employee turnover modeling), and automated data pipelines for small business operations.
+- **Beyond data:** I love traveling and trying new things—I spent a year living in Granada and am now based in Huelva. When I'm away from the screen, you'll usually find me swimming.
+
+---
+
+### Featured Projects
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **[Global eSports Earnings Analysis (MSc Thesis)](TU_LINK_AQUI)** | Econometric study on the determinants of professional eSports player earnings using panel data methods. | `R` `Panel Data` `Econometrics` |
+| **[La Escalinata — Automated Data Pipeline & Analytics](TU_LINK_AQUI)** | End-to-end ETL workflow, sales auditing, and interactive reporting built for a real-world café business. | `Python` `SQL` `Supabase` `Streamlit` |
+| **[Financial Inclusion ML Study](TU_LINK_AQUI)** *(In Progress)* | Cross-country classification study assessing fairness and generalizability using World Bank datasets. | `Python` `scikit-learn` |
+| **[Employee Turnover & HR Analytics](TU_LINK_AQUI)** | Predictive modeling and exploratory analysis focused on workforce retention drivers. | `Python` `Power BI` `SQL` |
+
+> Earlier work including interactive dashboards, Peruvian electoral/political analyses, and COVID-19 reports can be found in my [portfolio](https://sites.google.com/view/anamumaq).
+
+---
+
+### Technical Stack
+
+**Languages & Statistical Computing**
+![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=e2e8f0)
+![R](https://img.shields.io/badge/R-1e293b?style=flat-square&logo=r&logoColor=e2e8f0)
+![SQL](https://img.shields.io/badge/SQL-1e293b?style=flat-square&logo=postgresql&logoColor=e2e8f0)
+![Stata](https://img.shields.io/badge/Stata-1e293b?style=flat-square&logoColor=e2e8f0)
+![MATLAB](https://img.shields.io/badge/MATLAB-1e293b?style=flat-square&logoColor=e2e8f0)
+
+**Business Intelligence & Analytics**
+![Power BI](https://img.shields.io/badge/Power_BI-1e293b?style=flat-square&logo=powerbi&logoColor=e2e8f0)
+![DAX](https://img.shields.io/badge/DAX-1e293b?style=flat-square&logoColor=e2e8f0)
+![M Language](https://img.shields.io/badge/M_Language-1e293b?style=flat-square&logoColor=e2e8f0)
+![Tableau](https://img.shields.io/badge/Tableau-1e293b?style=flat-square&logo=tableau&logoColor=e2e8f0)
+![Streamlit](https://img.shields.io/badge/Streamlit-1e293b?style=flat-square&logo=streamlit&logoColor=e2e8f0)
+
+**Databases & Infrastructure**
+![Supabase](https://img.shields.io/badge/Supabase-1e293b?style=flat-square&logo=supabase&logoColor=e2e8f0)
